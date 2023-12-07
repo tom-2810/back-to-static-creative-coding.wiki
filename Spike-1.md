@@ -22,6 +22,9 @@ Ik wil op page-transition een typisch pop-art WOW wolkje tonen. Met als achtergr
 
 # Bouwen
 
+Voor mijn portfolio wil ik ook een page-transition gaan toepassen. Dit wil ik het liefst met GSAP doen, zodat de animaties alleen met JS werken. Ook heb ik gemerkt dat Svelte transitions niet zo goed samen met GSAP werkt. Dit komt omdat GSAP ScrollTrigger de elementen posities zoekt, zodra alle elementen gerenderd zijn (onMount). Maar Svelte kan dan nog de elementen aan het verplaatsen zijn, waardoor GSAP in de war raakt.
+Helaas merk ik tijdens het bouwen, dat de pagina's een volledige reload doen doordat ik `window.location = destination;` gebruik. Hiermee kan ik direct na de GSAP animatie de gebruiker daadwerkelijk laten navigeren. Voor mijn portfolio wil ik nog andere opties onderzoeken, want door deze reload wordt de client-side rendering niet ingezet door de browser...
+
 # Testen
 
 ## User Test
