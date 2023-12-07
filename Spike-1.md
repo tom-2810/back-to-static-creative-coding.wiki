@@ -14,7 +14,7 @@ Ik heb deze termen bij Pinterest opgezocht:
 ![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/3ee01b90-c4b4-4c89-9408-df1eea04aeed)
 ![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/3fe1b3a2-3cbe-4bd4-bfd6-996d559e3462)
 ![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/c549a5d2-55eb-48f4-87bc-edae439942ed)
-
+![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/ca2814e1-4a23-48c8-8364-402876bfd8ff)
 
 # Analyseren
 
