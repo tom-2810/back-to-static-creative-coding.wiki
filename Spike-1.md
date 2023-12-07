@@ -10,6 +10,8 @@ Ik heb dit concept bij Pinterest opgezocht:
 
 # Ontwerpen
 
+Ik wil op page-transition een typisch pop-art WOW wolkje tonen. Met als achtergrond van die bekende strepen die ook hierboven bij de inspiratie terug te vinden zijn.
+
 ## Schetsen
 
 ## Breakdown
