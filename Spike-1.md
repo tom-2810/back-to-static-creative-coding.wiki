@@ -2,8 +2,6 @@
 
 Mysterious abstract gradient header
 
-![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/cea99953-e901-4a31-b03e-49744e51138f)
-
 ## Inspiratie
 
 Bij Mysterious denk ik aan iets dat niet altijd logisch hoeft te zijn. Misschien doet dit het tegenovergestelde van de user input of juist iets duisters. Dit sluit aan bij het abstracte.
