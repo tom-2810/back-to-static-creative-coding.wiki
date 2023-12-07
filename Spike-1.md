@@ -10,11 +10,13 @@ Ik heb dit concept bij Pinterest opgezocht:
 
 # Ontwerpen
 
-![wow-pop-art-lettering-poster-free-png 1](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/21b56423-79f4-4de0-9090-4794da93c533)
-
 ## Schetsen
 
 ## Breakdown
+
+## Assets
+
+![wow-pop-art-lettering-poster-free-png 1](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/21b56423-79f4-4de0-9090-4794da93c533)
 
 # Bouwen
 
