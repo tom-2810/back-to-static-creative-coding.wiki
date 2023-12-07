@@ -1,1 +1,1 @@
-Welcome to the back-to-static-creative-coding wiki!
+Eerst heb ik het bestaande Toolgankelijk project binnengehaald. Daarnaast wilde ik het project instellen als Static Site.
