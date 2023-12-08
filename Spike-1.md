@@ -43,6 +43,9 @@ onMount(() => {
 ```
 
 De Page-transition werkt niet zonder JS. De gebruiker kan gewoon navigeren en met JS word dit enhancend met een page-transition animatie.
+
+https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/a356f823-d8f6-477d-bfb2-3bf45a262526
+
 # Testen
 
 ## User Test
