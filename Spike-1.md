@@ -41,6 +41,8 @@ onMount(() => {
   wow.src = wowSound
 });
 ```
+
+De Page-transition werkt niet zonder JS. De gebruiker kan gewoon navigeren en met JS word dit enhancend met een page-transition animatie.
 # Testen
 
 ## User Test
