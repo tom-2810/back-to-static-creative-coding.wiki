@@ -14,6 +14,8 @@ Ik wil op page-transition een typisch pop-art WOW wolkje tonen. Met als achtergr
 
 ## Schetsen
 
+![spike-1-schets](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/77e6a658-90bb-4494-9941-bed8c3284b6a)
+
 ## Breakdown
 
 ## Assets
