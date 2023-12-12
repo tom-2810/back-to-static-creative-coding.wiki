@@ -18,6 +18,8 @@ Ook zie ik bij Brutalist vaak grote, statige, stoere en tikkeltje kille gebouwen
 
 # Ontwerpen
 
+<img width="1350" alt="Screenshot 2023-12-12 at 16 40 43" src="https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/7ae0b3ce-42e4-475b-9c31-97ec4e5ee5b7">
+
 ## Schetsen
 
 
