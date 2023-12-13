@@ -28,4 +28,37 @@ Ook zie ik bij Brutalist vaak grote, statige, stoere en tikkeltje kille gebouwen
 
 # Bouwen
 
+Meerdere lagen van Partner kaartjes om het 3d effect na te bootsen.
+
+```html
+<ul>
+    {#each data.websites as website}
+      <SpikePartner {website} layer="front" />
+    {/each}
+  </ul>
+
+  <ul class="bg">
+    {#each data.websites.reverse() as website}
+      <SpikePartner {website} />
+    {/each}
+  </ul>
+```
+
+Met GSAP heb ik een scroll animatie proberen te maken, die vergelijkbaar is met de website van Melkweg.
+
+```js
+let tl = gsap.timeline({
+      scrollTrigger: {
+        trigger: "ul.bg",
+        start: `-20% top`,
+        end: `120% bottom`,
+        scrub: 1,
+        markers: false,
+      },
+    });
+    tl.to("ul.bg", {
+      y: 900,
+    });
+```
+
 ## User Test
