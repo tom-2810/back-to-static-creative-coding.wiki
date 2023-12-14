@@ -55,6 +55,9 @@ let tl = gsap.timeline({
     });
 ```
 
+![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/c0353042-0aaf-4b79-9cf4-b1d92b81d6eb)
+
+
 In het kader van Brutalisme heb ik een 3d toren gebouwd.
 Hierbij heb ik het perspectief property gebruikt en preserve-3d, om het gewenste effect te krijgen.
 
