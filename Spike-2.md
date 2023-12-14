@@ -105,5 +105,18 @@ En dan iedere `.floor` naar beneden verplaatsen door gebruik te maken van de `nt
 
 ![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/fc2ed39e-a800-4866-944a-c78144a7f2e1)
 
+Voor een algehele brutalist uitstraling heb ik geprobeerd een dominant patroon te implementeren.
+Door meerdere `box-shadows` toe te passen krijgt te website een lijst.
+```
+box-shadow: 0px 0px 0px 4px var(--c-background),
+    0px 0px 0px 8px white,
+    0px 0px 0px 12px var(--c-background),
+    0px 0px 0px 16px white,
+    0px 0px 0px 20px var(--c-background),
+    0px 0px 0px 24px white;
+```
+
+![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/87f6f4f0-84a5-42a3-a159-e0a67a786252)
+
 
 ## User Test
