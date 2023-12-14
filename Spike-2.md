@@ -107,7 +107,7 @@ En dan iedere `.floor` naar beneden verplaatsen door gebruik te maken van de `nt
 
 Voor een algehele brutalist uitstraling heb ik geprobeerd een dominant patroon te implementeren.
 Door meerdere `box-shadows` toe te passen krijgt te website een lijst.
-```
+```css
 box-shadow: 0px 0px 0px 4px var(--c-background),
     0px 0px 0px 8px white,
     0px 0px 0px 12px var(--c-background),
