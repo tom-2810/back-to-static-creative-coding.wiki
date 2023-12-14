@@ -61,4 +61,49 @@ let tl = gsap.timeline({
     });
 ```
 
+In het kader van Brutalisme heb ik een 3d toren gebouwd.
+Hierbij heb ik het perspectief property gebruikt en preserve-3d, om het gewenste effect te krijgen.
+
+```html
+<div class="tower">
+    <div class="floor" />
+    <div class="floor" />
+    <div class="floor" />
+```
+
+```css
+.tower {
+        position: relative;
+        top: -5rem;
+        height: 250px;
+        width: 250px;
+        perspective: 300px;
+    }
+
+    .floor {
+        position: absolute;
+        border: 3px solid white;
+        transform-style: preserve-3d;
+        transform: rotateX(80deg);
+        height: 100%;
+        width: 100%;
+        animation: 1s fold-out forwards;
+    }
+```
+
+En dan iedere `.floor` naar beneden verplaatsen door gebruik te maken van de `nth-child(n)` css selector.
+```css
+.floor:nth-child(1n) {
+        top: 0;
+    }
+
+    .floor:nth-child(2n) {
+        top: 10px;
+    }
+
+    .floor:nth-child(3n) {
+        top: 20px;
+    }
+```
+
 ## User Test
