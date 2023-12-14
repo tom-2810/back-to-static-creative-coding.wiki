@@ -20,12 +20,6 @@ Ook zie ik bij Brutalist vaak grote, statige, stoere en tikkeltje kille gebouwen
 
 <img width="1350" alt="Screenshot 2023-12-12 at 16 43 07" src="https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/1dd534e7-4fc9-4e80-bbbe-cbbfa50374b9">
 
-## Schetsen
-
-
-## Assets
-
-
 # Bouwen
 
 Meerdere lagen van Partner kaartjes om het 3d effect na te bootsen.
