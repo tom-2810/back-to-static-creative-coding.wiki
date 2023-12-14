@@ -100,4 +100,7 @@ En dan iedere `.floor` naar beneden verplaatsen door gebruik te maken van de `nt
     }
 ```
 
+![image](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/fc2ed39e-a800-4866-944a-c78144a7f2e1)
+
+
 ## User Test
