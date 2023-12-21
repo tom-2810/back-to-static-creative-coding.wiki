@@ -1,6 +1,8 @@
 # Concept
 
+Synthwave color animation
 
+https://codepen.io/Tom2810/pen/poYoJrp
 
 ## Inspiratie
 
@@ -13,7 +15,7 @@
 
 # Bouwen
 
-<img width="1267" alt="Screenshot 2023-12-21 at 20 47 53" src="https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/b6dbbb87-67b4-4e6d-8968-4d40e9588bd1">
+<img width="1147" alt="Screenshot 2023-12-21 at 21 14 37" src="https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/e4bf9499-65ee-4588-a472-063217e2b4ae">
 
 De kleur van de zon heb ik gemaakt met de hsl waardes.
 Eerst heb ik deze aangemaakt in de `:root` selector en vervolgens aangepast voor de `.grid-container`.
