@@ -13,4 +13,34 @@
 
 # Bouwen
 
+<img width="1267" alt="Screenshot 2023-12-21 at 20 47 53" src="https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/b6dbbb87-67b4-4e6d-8968-4d40e9588bd1">
+
+De kleur van de zon heb ik gemaakt met de hsl waardes.
+Eerst heb ik deze aangemaakt in de `:root` selector en vervolgens aangepast voor de `.grid-container`.
+
+```css
+:root {
+  --h;
+  --s;
+  --l;
+}
+
+.grid-container {
+  --h: 340;
+  --s: 100%;
+  --l: 50%;
+}
+```
+
+En de grid child `.grid` inherits deze instellingen.
+
+```css
+.grid-container .grid {
+  background: linear-gradient(
+180deg, 
+transparent 0px, hsl(var(--h), var(--s), var(--l)) 0%, hsl(var(--h), var(--s), var(--l)) 2px, transparent 0px), 
+linear-gradient(
+90deg, transparent 0px, hsl(var(--h), var(--s), var(--l)) 0%, hsl(var(--h), var(--s), var(--l)) 3px, transparent 0px); 
+}
+```
 
