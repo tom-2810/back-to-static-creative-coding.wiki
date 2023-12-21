@@ -44,3 +44,15 @@ linear-gradient(
 }
 ```
 
+Het effect van het alsmaar doorlopende kavel heb ik gemaakt door middel van het bovenstaande gradient. De animatie werkt door telkens de achtergrond positie te verplaatsen en te resetten op hetzelfde punt van een horizontale lijn.
+
+```css
+@keyframes drive {
+  from {
+    background-position:0 2rem
+  }
+  to {
+    background-position:0 10rem
+  }
+}
+```
