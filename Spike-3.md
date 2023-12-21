@@ -6,6 +6,8 @@ https://codepen.io/Tom2810/pen/poYoJrp
 
 ## Inspiratie
 
+<img width="1267" alt="Screenshot 2023-12-21 at 21 26 15" src="https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/03d13a93-f84f-4ca9-8906-6d93223b1f16">
+
 # Assets
 
 ![mountains](https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/6dc08ac5-82e3-4f2f-9833-4aca24dc24d4)
