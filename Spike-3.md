@@ -15,7 +15,7 @@ https://codepen.io/Tom2810/pen/poYoJrp
 
 # Bouwen
 
-<img width="1147" alt="Screenshot 2023-12-21 at 21 14 37" src="https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/e4bf9499-65ee-4588-a472-063217e2b4ae">
+<img width="1147" alt="Screenshot 2023-12-21 at 21 22 40" src="https://github.com/tom-2810/back-to-static-creative-coding/assets/112861614/9d371c4e-82a7-4226-aefa-9992e903e5c3">
 
 De kleur van de zon heb ik gemaakt met de hsl waardes.
 Eerst heb ik deze aangemaakt in de `:root` selector en vervolgens aangepast voor de `.grid-container`.
