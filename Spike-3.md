@@ -56,3 +56,15 @@ Het effect van het alsmaar doorlopende kavel heb ik gemaakt door middel van het 
   }
 }
 ```
+
+Deze keyframe heb ik ook gebruikt voor de ruimtes die de zon een animatie geeft. Samen met een overliggende harde gradient krijgt de zon een soort van jalousie/tv-zender effect.
+
+```css
+background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 1rem,
+    black 1rem,
+    black
+  );
+```
