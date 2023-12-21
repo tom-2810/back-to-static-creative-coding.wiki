@@ -68,3 +68,9 @@ background: repeating-linear-gradient(
     black
   );
 ```
+
+Voor mijn vorige spike (brutalist) heb ik geleerd hoe je 3d-achtige objecten kan maken enkel met CSS. Ditzelfde heb ik toegepast om deze spike om het veld een diepte gevoel te geven.
+
+```css
+  transform: perspective(300px) rotateX(70deg) scale(1.5);
+```
